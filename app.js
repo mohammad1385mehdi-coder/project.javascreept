@@ -1,5 +1,5 @@
 var user = {
-    firstName: 'MohammadMehdi',
+    firstName: 'Mohammad-Mehdi',
     lastName: 'Golparvar',
     age:20,
     hasCar: false,
